@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+
+# Local capture dumps & secrets
+captures/
+*.har
+*.pcap
+.env
+.env.*
+*.local.*
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+{
+  "domain": "tl_sg2005",
+  "name": "TP-LINK TL-SG2005",
+  "codeowners": ["@covenoob"],
+  "config_flow": true,
+  "documentation": "https://github.com/covenoob/ha_TL-SG2005",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/covenoob/ha_TL-SG2005/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
